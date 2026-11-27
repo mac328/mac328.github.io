@@ -14,6 +14,7 @@
 | ここ（トップ） | 提供者ぜんたいのもの | `app-ads.txt`、328 Studio の案内 |
 | `/images/<アプリ>/` | 案内ページ（index.html）に出すアイコンとスクリーンショット | `images/barabaraquiz/icon.webp`、`1.webp`… |
 | `/barabaraquiz/` | バラバラ問題文クイズのもの | プライバシーポリシー |
+| `/postalmap/` | 郵便番号マップのもの（原本は非公開の `mac328/postal-map` の docs/privacy.html） | プライバシーポリシー |
 | `/eiken-dojo/` | 反復トレのもの（**別のリポジトリ** `mac328/eiken-dojo` から配信） | Web版、プライバシーポリシー |
 
 反復トレのポリシーは、1本目のときの決まりで `mac328/eiken-dojo` のほうにある。
